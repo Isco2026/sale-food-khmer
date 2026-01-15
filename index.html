@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ភោជនីយដ្ឋានខ្មែរយើង - រស់ជាតិដើម</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanuman:wght@400;700&family=Kantumruy+Pro:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <style>
+      :root {
+        --primary-color: #e67e22;
+        --dark-color: #2c3e50;
+      }
+      body {
+        font-family: "Kantumruy Pro", sans-serif;
+        background-color: #fffaf5;
+      }
+      h1,
+      h2,
+      h3,
+      .navbar-brand {
+        font-family: "Hanuman", serif;
+        color: var(--dark-color);
+      }
+
+      /* Navbar */
+      .navbar {
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      .nav-link {
+        color: var(--dark-color) !important;
+        font-weight: 500;
+      }
+      .nav-link:hover {
+        color: var(--primary-color) !important;
+      }
+
+      /* Swiper Hero Section */
+      .swiper {
+        width: 100%;
+        height: 80vh;
+      }
+      .swiper-slide {
+        position: relative;
+        overflow: hidden;
+      }
+      .slide-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: white;
+        z-index: 2;
+        width: 80%;
+      }
+      .slide-content h1 {
+        font-size: 3.5rem;
+        color: white;
+        text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+      }
+      .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.4);
+      }
+
+      /* Menu Section */
+      .menu-card {
+        border: none;
+        transition: 0.3s;
+        border-radius: 15px;
+        overflow: hidden;
+      }
+      .menu-card:hover {
+        transform: translateY(-10px);
+      }
+      .price {
+        color: var(--primary-color);
+        font-weight: bold;
+        font-size: 1.2rem;
+      }
+
+      /* Footer */
+      footer {
+        background: var(--dark-color);
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+      <div class="container">
+        <a
+          class="navbar-brand fw-bold text-uppercase"
+          href="#"
+          style="color: var(--primary-color)"
+          >ភោជនីយដ្ឋានយើង</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="#home">ទំព័រដើម</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#menu">ម៉ឺនុយ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">អំពីយើង</a>
+            </li>
+            <li class="nav-item">
+              <a
+                class="nav-link btn btn-warning text-white ms-lg-3 px-4"
+                href="#reserve"
+                >កក់តុ</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="swiper mySwiper" id="home">
+      <div class="swiper-wrapper">
+        <div
+          class="swiper-slide"
+          style="
+            background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1470')
+              center/cover;
+          "
+        >
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h1>រសជាតិខ្មែរពិតៗ</h1>
+            <p class="fs-4">បទពិសោធន៍អាហារដ៏អស្ចារ្យជាមួយគ្រួសាររបស់អ្នក</p>
+          </div>
+        </div>
+        <div
+          class="swiper-slide"
+          style="
+            background: url('https://images.unsplash.com/photo-1555939594-58d7cb561ad1?q=80&w=1374')
+              center/cover;
+          "
+        >
+          <div class="overlay"></div>
+          <div class="slide-content">
+            <h1>គ្រឿងផ្សំស្រស់ៗរាល់ថ្ងៃ</h1>
+            <p class="fs-4">សុខភាព និង គុណភាព ជាចម្បង</p>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-button-next text-white"></div>
+      <div class="swiper-button-prev text-white"></div>
+    </div>
+
+    <div class="container my-5" id="menu">
+      <h2 class="text-center mb-5">ម៉ឺនុយពិសេសប្រចាំហាង</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food4.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">អាម៉ុកត្រីរ៉ស់</h5>
+              <p class="card-text text-muted">
+                រសជាតិដើមបែបបុរាណ ឈ្ងុយខ្ទិះដូង
+              </p>
+              <p class="price">$5.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500"
+              class="card-img-top"
+              alt="ម្ហូប"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">សាឡាត់បន្លែស្រស់</h5>
+              <p class="card-text text-muted">បន្លែធម្មជាតិពីចំការក្នុងស្រុក</p>
+              <p class="price">$3.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food3.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">បាញ់ឆែវ</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$2.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food2.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">មាន់ដុត</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$2.50</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food5.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំបញ្ចុកខ្មែរ</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$10.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food1.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">ត្រីបំពងទឹកត្រីជូអែម</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$5.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food6.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">ប្រហុកចំហុយស្បែកជ្រូក</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food7.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">ប្រហុកក្រសាំង</h5>
+              <p class="card-text text-muted">បែបខ្មែរ</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500"
+              class="card-img-top"
+              alt="ម្ហូប"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title">ភីហ្សាបែបខ្មែរ</h5>
+              <p class="card-text text-muted">ការច្នៃប្រឌិតថ្មីប្លែកមាត់</p>
+              <p class="price">$8.00</p>
+            </div>
+          </div>
+        </div>
+<div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food8.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំត្នោតខ្មែរ</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food9.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំអន្សមជ្រូក</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food10.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំអាកោខ្មែរ</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food11.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំកងខ្មែរ</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food12.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំចាក់កាចាន់ខ្មែរ</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card menu-card shadow-sm h-100">
+            <img src="/asets/igamge/food13.jpg" class="card-img-top" alt="ម្ហូប" />
+            <div class="card-body text-center">
+              <h5 class="card-title">នំចាំងខ្មែរ</h5>
+              <p class="card-text text-muted">រសជាតិឈ្ងុយឆ្ងាញ់</p>
+              <p class="price">$2.00</p>
+            </div>
+          </div>
+        </div>
+    <div class="container my-5 py-5 border-top" id="reserve">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <h2>កក់តុជាមុន</h2>
+          <p>
+            សូមបំពេញព័ត៌មានខាងក្រោម ដើម្បីឱ្យយើងរៀបចំកន្លែងដ៏ល្អសម្រាប់អ្នក។
+          </p>
+          <form>
+            <div class="mb-3">
+              <input
+                type="text"
+                class="form-control"
+                placeholder="ឈ្មោះរបស់អ្នក"
+              />
+            </div>
+            <div class="mb-3">
+              <input
+                type="tel"
+                class="form-control"
+                placeholder="លេខទូរស័ព្ទ"
+              />
+            </div>
+            <div class="mb-3">
+              <input type="date" class="form-control" />
+            </div>
+            <button type="submit" class="btn btn-warning px-5 py-2">
+              ផ្ញើសំណើកក់
+            </button>
+          </form>
+        </div>
+        <div class="col-md-6 text-center mt-4 mt-md-0">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500"
+            class="img-fluid rounded-circle shadow"
+            alt="Restaurant interior"
+          />
+        </div>
+      </div>
+    </div>
+
+    <footer class="py-5">
+      <div class="container text-center">
+        <h3 class="text-warning mb-4">ភោជនីយដ្ឋានយើង</h3>
+        <p>អាសយដ្ឋាន៖ ផ្លូវ ១២៣ ភ្នំពេញ កម្ពុជា</p>
+        <p>ទូរស័ព្ទ៖ 012 345 678</p>
+        <div class="mt-4">
+          <p class="mb-0">© ២០២៦ រក្សាសិទ្ធិដោយ MyRestaurant</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        loop: true,
+        autoplay: { delay: 4000 },
+        navigation: {
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+      });
+    </script>
+  </body>
+</html>
